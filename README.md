@@ -7,10 +7,10 @@ $ git clone https://github.com/amazingandyyy/mern-stack
 ```
 
 # Usage(make it run on your machine)
-### Client-side usage(PORT: 8080)
+### Client-side usage(PORT: 8088)
 ```terminal
 $ cd client
-$ yarn
+$ npm i
 $ npm run dev
 ```
 
@@ -19,7 +19,7 @@ $ npm run dev
 )
 ```terminal
 $ cd server
-$ yarn
+$ npm i
 $ npm run dev
 ```
 
